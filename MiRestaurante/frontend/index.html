@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Restaurante - La Salle</title>
+    <link class="css-deck" rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <button onclick="cambiarVista('mesero')" class="btn-nav activo" id="btn-mesero">Mesero (Tomar Pedido)</button>
+        <button onclick="cambiarVista('cocina')" class="btn-nav" id="btn-cocina">Cocina (Monitor)</button>
+        <button onclick="cambiarVista('cajero')" class="btn-nav" id="btn-cajero">Cajero (Cobros)</button>
+    </nav>
+
+    <section id="vista-mesero" class="vista activa">
+        <h2>Panel del Mesero</h2>
+        
+        <div class="config-pedido" style="background: white; padding: 15px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <label Http-equiv="Content-Type" style="font-weight: bold; margin-right: 10px;">Tipo de Pedido (Factory):</label>
+            <select id="select-tipo-pedido" style="padding: 8px; font-size: 14px; border-radius: 4px; border: 1px solid #ccc;">
+                <option value="Mesa">Consumo en Mesa 🍽️</option>
+                <option value="Delivery">Despacho a Delivery 🛵</option>
+                <option value="Para Llevar">Orden Para Llevar 🛍️</option>
+            </select>
+        </div>
+
+        <div class="menu-platos">
+            <div class="tarjeta-plato">
+                <h3>Lomo Saltado</h3>
+                <p>S/ 25.50</p>
+                <button onclick="enviarPedido('Lomo Saltado', 25.50)" class="btn-accion btn-azul">Pedir a Cocina</button>
+            </div>
+            <div class="tarjeta-plato">
+                <h3>Ceviche</h3>
+                <p>S/ 30.00</p>
+                <button onclick="enviarPedido('Ceviche', 30.00)" class="btn-accion btn-azul">Pedir a Cocina</button>
+            </div>
+        </div>
+        <div id="notificacion-mesero" class="mensaje-exito"></div>
+    </section>
+
+    <section id="vista-cocina" class="vista oculta monitor-negro">
+        <h2>Monitor de Cocina</h2>
+        <div id="lista-pedidos-cocina" class="contenedor-pedidos">
+            <p class="texto-vacio">Esperando nuevos pedidos...</p>
+        </div>
+    </section>
+
+    <section id="vista-cajero" class="vista oculta">
+        <h2>Caja Registradora</h2>
+        <div id="lista-pedidos-caja" class="contenedor-pedidos">
+            <p class="texto-vacio">No hay cuentas pendientes por cobrar.</p>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

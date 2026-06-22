@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+.navbar {
+    background-color: #333;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-nav {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #555;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-nav.activo { background-color: #4CAF50; font-weight: bold; }
+.btn-nav:hover { background-color: #666; }
+
+.vista {
+    padding: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.oculta { display: none; }
+.activa { display: block; }
+
+/* Estilos Mesero */
+.menu-platos {
+    display: flex;
+    gap: 20px;
+}
+.tarjeta-plato {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    flex: 1;
+}
+.btn-accion {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+.btn-azul { background-color: #007BFF; }
+.btn-azul:hover { background-color: #0056b3; }
+
+/* Estilos Cocina */
+.monitor-negro {
+    background-color: #1a1a1a;
+    color: #00FF00;
+    min-height: 80vh;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.ticket {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 5px solid #FF5722;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn-verde { background-color: #28a745; }
+.mensaje-exito { color: green; font-weight: bold; margin-top: 15px; }
